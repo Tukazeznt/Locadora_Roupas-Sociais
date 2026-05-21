@@ -1,0 +1,44 @@
+[
+    {
+        "tipo": "Terno",
+        "modelo": "Smoking",
+        "tamanho": "G",
+        "disponivel": false
+    },
+    {
+        "tipo": "Terno",
+        "modelo": "Terno Slim",
+        "tamanho": "M",
+        "disponivel": true
+    },
+    {
+        "tipo": "Vestido",
+        "modelo": "Vestido de Festa",
+        "tamanho": "P",
+        "disponivel": true
+    },
+    {
+        "tipo": "Vestido",
+        "modelo": "Vestido de Noiva",
+        "tamanho": "G",
+        "disponivel": false
+    },
+    {
+        "tipo": "Terno",
+        "modelo": "Terno Clássico",
+        "tamanho": "P",
+        "disponivel": false
+    },
+    {
+        "tipo": "Terno",
+        "modelo": "Terno Moderno",
+        "tamanho": "M",
+        "disponivel": true
+    },
+    {
+        "tipo": "Vestido",
+        "modelo": "Vestido de Madrinha",
+        "tamanho": "M",
+        "disponivel": true
+    }
+]

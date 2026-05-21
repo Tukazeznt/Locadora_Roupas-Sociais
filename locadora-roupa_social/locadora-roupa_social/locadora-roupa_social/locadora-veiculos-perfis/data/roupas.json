@@ -1,0 +1,14 @@
+[
+    {
+        "tipo": "Vestido",
+        "modelo": "Vestido de Madrinha",
+        "tamanho": "M",
+        "disponivel": false
+    },
+    {
+        "tipo": "Terno",
+        "modelo": "Terno Cl\u00e1ssico",
+        "tamanho": "P",
+        "disponivel": true
+    }
+]
